@@ -9,6 +9,11 @@ require_once 'config/session.php';
 
 requireLogin();
 
+// Handle logout
+if (isset($_GET['logout'])) {
+    logout();
+}
+
 $user_id = getCurrentUserId();
 $success = '';
 $error = '';
