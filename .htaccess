@@ -1,0 +1,29 @@
+# CV Multi-User Application
+# URL Rewriting Configuration
+
+RewriteEngine On
+RewriteBase /project_cv/
+
+# Redirect www to non-www (optional)
+# RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+# RewriteRule ^(.*)$ http://%1/$1 [R=301,L]
+
+# If the request is for existing file or directory, serve it directly
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Admin routes - don't rewrite
+RewriteCond %{REQUEST_URI} !^/project_cv/admin/
+RewriteCond %{REQUEST_URI} !^/project_cv/login\.php
+RewriteCond %{REQUEST_URI} !^/project_cv/dashboard\.php
+RewriteCond %{REQUEST_URI} !^/project_cv/edit_profile\.php
+RewriteCond %{REQUEST_URI} !^/project_cv/config/
+RewriteCond %{REQUEST_URI} !^/project_cv/assets/
+RewriteCond %{REQUEST_URI} !^/project_cv/uploads/
+RewriteCond %{REQUEST_URI} !\.(css|js|jpg|jpeg|png|gif|ico|svg|woff|woff2|ttf|eot)$
+
+# Route username URLs to view_cv.php
+RewriteRule ^([a-zA-Z0-9_]+)$ view_cv.php?u=$1 [L,QSA]
+
+# Error documents
+ErrorDocument 404 /project_cv/404.html

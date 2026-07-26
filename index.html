@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae | Teknik Informatika</title>
+  <meta name="description" content="Curriculum Vitae profesional, Mahasiswa Teknik Informatika.">
+
+  <!-- Google Fonts - Neobrutalism -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet with cache busting -->
+  <link rel="stylesheet" href="style.css?v=20260721">
+</head>
+<body>
+
+<!-- Toggle Tema -->
+<button class="theme-toggle" id="themeToggle" aria-label="Toggle tema gelap/terang">
+  <i class="fa-solid fa-moon"></i>
+</button>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="avatar"><img src="assets/default-avatar.svg" alt="Foto Profil"></div>
+  <h1 class="heading">NAMA LENGKAP</h1>
+  <p class="subtitle">Mahasiswa Teknik Informatika</p>
+  <p class="univ">Universitas Anda</p>
+
+  <div class="divider"></div>
+  <span class="side-label">Kontak</span>
+  <ul class="contact-list">
+    <li><i class="fa-solid fa-phone"></i> +62 812 3456 7890</li>
+    <li><i class="fa-solid fa-envelope"></i> email@domain.com</li>
+    <li><i class="fa-brands fa-instagram"></i> @username.ig</li>
+    <li><i class="fa-brands fa-github"></i> github.com/username</li>
+  </ul>
+
+  <div class="divider"></div>
+  <span class="side-label">Keahlian</span>
+  <div class="skill"><div class="skill-header"><span>HTML, CSS, JavaScript</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" data-w="80"></div></div></div>
+  <div class="skill"><div class="skill-header"><span>PHP &amp; MySQL</span><span>75%</span></div><div class="skill-bar"><div class="skill-fill" data-w="75"></div></div></div>
+  <div class="skill"><div class="skill-header"><span>Communication &amp; Teamwork</span><span>85%</span></div><div class="skill-bar"><div class="skill-fill" data-w="85"></div></div></div>
+
+  <div class="divider"></div>
+  <span class="side-label">Prestasi</span>
+  <ul class="trophy-list">
+    <li><i class="fa-solid fa-trophy"></i> Juara Lomba Website Tingkat Kampus</li>
+    <li><i class="fa-solid fa-trophy"></i> Peserta Pelatihan Coding Nasional</li>
+  </ul>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <div class="section" id="profil">
+    <span class="section-label">Tentang Saya</span>
+    <h2 class="section-title">Profil</h2>
+    <div class="profile-card">
+      <p>Saya adalah mahasiswa Teknik Informatika yang tertarik dalam pengembangan web dan teknologi informasi. Memiliki pengalaman dalam organisasi kemahasiswaan serta beberapa sertifikasi bidang teknologi.</p>
+      <div class="badges">
+        <span class="badge">IPK 3.50</span>
+        <span class="badge">Semester 6</span>
+        <span class="badge">Teknik Informatika</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="pendidikan">
+    <span class="section-label">Latar Belakang Akademik</span>
+    <h2 class="section-title">Pendidikan</h2>
+    <div class="edu-card">
+      <h3>Universitas Anda</h3>
+      <p class="edu-sub">S1 Teknik Informatika | 2023 - Sekarang</p>
+      <div class="edu-stats">
+        <div class="edu-stat"><div class="num">3.50</div><div class="lbl">IPK</div></div>
+        <div class="edu-stat"><div class="num">6</div><div class="lbl">Semester</div></div>
+        <div class="edu-stat"><div class="num">2023</div><div class="lbl">Angkatan</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="organisasi">
+    <span class="section-label">Kepemimpinan dan Keterlibatan</span>
+    <h2 class="section-title">Pengalaman Organisasi</h2>
+    <div class="org-grid">
+      <div class="org-card">
+        <h3>Anggota Divisi Hubungan Masyarakat</h3>
+        <div class="org-role">Himpunan Mahasiswa Teknik Informatika | 2024 - Sekarang</div>
+        <ul>
+          <li><i class="fa-solid fa-circle"></i> Mengelola komunikasi internal organisasi</li>
+          <li><i class="fa-solid fa-circle"></i> Membantu koordinasi kegiatan kemahasiswaan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section" id="sertifikasi">
+    <span class="section-label">Pengembangan Profesional</span>
+    <h2 class="section-title">Sertifikasi</h2>
+    <div class="cert-grid">
+      <div class="cert-item">
+        <div class="cert-icon"><i class="fa-brands fa-html5"></i></div>
+        <div><div class="cert-name">Belajar Dasar Pemrograman Web</div><div class="cert-source">Dicoding</div></div>
+      </div>
+      <div class="cert-item">
+        <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <div><div class="cert-name">Introduction to IT</div><div class="cert-source">Coursera</div></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="ft-line"></div>
+    <h4>Nama Lengkap</h4>
+    <p class="ft-sub">Mahasiswa Teknik Informatika | Universitas Anda</p>
+    <div class="ft-socials">
+      <a href="https://github.com/username" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://instagram.com/username.ig" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:email@domain.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="tel:+6281234567890" aria-label="Telepon"><i class="fa-solid fa-phone"></i></a>
+    </div>
+    <p class="ft-credit">Platform CV Multi-User</p>
+  </footer>
+
+</main>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>

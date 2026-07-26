@@ -1,0 +1,39 @@
+# PHP
+*.log
+*.cache
+
+# Database credentials (if sensitive)
+# config/database.php
+
+# Uploads folder (user uploaded files)
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Node modules (if using npm in future)
+node_modules/
+package-lock.json
+
+# Environment files
+.env
+.env.local
+
+# Error logs
+error_log
+php_errors.log
